@@ -74,8 +74,8 @@ const Hero = () => {
             className="absolute top-[20%] left-1/2 -translate-x-1/2 object-cover"
             src={Scientist}
             alt="scientist"
-            width={700}
-            height={700}
+            width={1000}
+            height={1000}
           />
         </div>
       </div>
